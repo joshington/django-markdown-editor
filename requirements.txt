@@ -1,5 +1,5 @@
 Django
-Markdown==3.3.4
+Markdown==3.8.1
 requests
 martor
 gunicorn
